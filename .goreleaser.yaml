@@ -41,7 +41,7 @@ homebrew_casks:
       email: bot@goreleaser.com
     commit_msg_template: "Brew cask update for `{{ .ProjectName }}` version `{{ .Tag }}`"
     homepage: "https://github.com/kulapard/go-eatme"
-    description: "Simple tool to manage multiple git/hg repositories at once. It goes through all subdirectories recursively and concurrently execute specified command in all af them."
+    description: "Simple tool to manage multiple git/hg repositories at once. It goes through all subdirectories recursively and concurrently executes the specified command in all of them."
     license: "MIT"
     # GoReleaser hooks render the deprecated `postflight` stanza, so emit `postflight_steps` directly.
     custom_block: |

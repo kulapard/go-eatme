@@ -6,7 +6,7 @@
 [![CI](https://github.com/kulapard/go-eatme/actions/workflows/ci.yml/badge.svg)](https://github.com/kulapard/go-eatme/actions/workflows/ci.yml)
 
 Simple tool to manage multiple git/hg repositories at once. It goes through all subdirectories recursively and
-concurrently execute specified command in all af them.
+concurrently executes the specified command in all of them.
 
 ## Install ##
 
